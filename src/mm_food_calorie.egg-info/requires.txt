@@ -1,0 +1,7 @@
+numpy>=1.26
+pandas>=2.2
+h5py>=3.10
+Pillow>=10.0
+torch>=2.4
+torchvision>=0.19
+transformers>=4.41

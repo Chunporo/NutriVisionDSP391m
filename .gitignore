@@ -1,0 +1,29 @@
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.venv/
+.vscode/
+.idea/
+
+# Generated artifacts
+artifacts/
+checkpoints/
+logs/
+data/
+
+# Notebook checkpoints
+.ipynb_checkpoints/
+
+# Large data files
+MM-Food-100K.csv
+MM-Food-100K-capped.csv
+MM-Food-100K-no-outliers.csv
+
+# Environment & system files
+.venv/
+.cache/
+.nv/
+.claude/
+.claude.json
+*.lock
